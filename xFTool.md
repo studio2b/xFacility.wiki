@@ -14,9 +14,13 @@ If 'Accept: application/json' or 'X_Requested_With: XMLHttpRequest' is included 
 ##Methods
 
 ###POST
+POST method is using to write data or create something new.
 
 ###GET
+GET method is using to read data.
 
-###UP
+###PUT
+PUT method is using to update data.
 
 ###DELETE
+DELETE method is using to delete data.
