@@ -6,7 +6,9 @@ XFTool is the main class to make a app.
 ##REST API
 
 //example.com/toolInstanceName/methodName/dataIndexNo
+
 //example.com/toolInstanceName/instanceVariable/methodName/dataIndexNo
+
 /dataIndexNo is optional
 
 ##HTTP Header
