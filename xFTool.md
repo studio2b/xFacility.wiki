@@ -16,6 +16,10 @@ If Apache is running on your server, below REST URI will be supported.
 
 /dataIndexNo is optional
 
+For example...
+//example.com/mail/send/
+//example.com/mail/read/123
+
 ##HTTP Header
 HTTP Headers are important when request is sent to xFTool. It defines how to process data which is sent.
 
