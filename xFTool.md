@@ -3,6 +3,12 @@ xFTool is the fastest way to make a back-end of HTML5 Apps. AJAX communication i
 #XFTool
 XFTool is the main class to make a app.
 
+##REST API
+
+//example.com/toolInstanceName/methodName/dataIndexNo
+//example.com/toolInstanceName/instanceVariable/methodName/dataIndexNo
+/dataIndexNo is optional
+
 ##HTTP Header
 HTTP Headers are important when request is sent to xFTool. It defines how to process data which is sent.
 
