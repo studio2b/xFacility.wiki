@@ -5,8 +5,13 @@ XFTool is the main class to make a app.
 
 ##REST API
 
+If Apache is running on your server, below REST URI will be supported.
+(The wizard of .htaccess will be included.)
+
+//example.com/toolInstanceName/methodName/
 //example.com/toolInstanceName/methodName/dataIndexNo
 
+//example.com/toolInstanceName/instanceVariable/methodName/
 //example.com/toolInstanceName/instanceVariable/methodName/dataIndexNo
 
 /dataIndexNo is optional
