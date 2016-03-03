@@ -8,6 +8,10 @@ xFacility(eXtended Facility) is the fastest way to make a back-end of HTML5 App 
 
 There are classes of xFIO are designed for low-level working such as dealing with directories or files, inserting some data into DB and sending data to other server for Web APIs.
 
+##xFCore
+
+Classes for relations, accounts, users, groups and authorities
+
 ##xFLibrary
 
 There are classes for accessing libraries. These libraries are based on understanding of humanities. As a result for several years of research, We classify digital data which people deal with into 6 kinds – objectives, people, tools, files, schedules and spots.
