@@ -17,7 +17,9 @@ If Apache is running on your server, below REST URI will be supported.
 /dataIndexNo is optional
 
 For example...
+
 //example.com/mail/send/
+
 //example.com/mail/read/123
 
 ##HTTP Header
